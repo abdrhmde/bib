@@ -2,34 +2,16 @@
   "profile": {
     "name": "A. Habiburrahman",
     "initials": "AH",
-    "avatarFile": "",
+    "avatarFile": "assets/e0be210f-42fa-47bf-a119-f5e4480ede45.jpeg",
     "avatarUrl": "https://storage.nu.or.id/storage/authors/1_1/thumb/iafr03626-copy_1770734498.webp",
-    "bio": "Tulis bio singkat Anda di sini secara manual — misalnya profesi, minat kajian, atau catatan perkenalan."
+    "bio": "Read, Write, and Imagine"
   },
-  "socials": [
+  "authorLinks": [
     {
-      "id": "instagram",
-      "label": "Instagram",
-      "url": "https://instagram.com/username_anda",
-      "enabled": true
+      "url": "https://jatim.nu.or.id/author/a-habiburrahman"
     },
     {
-      "id": "facebook",
-      "label": "Facebook",
-      "url": "https://facebook.com/username_anda",
-      "enabled": true
-    },
-    {
-      "id": "tiktok",
-      "label": "TikTok",
-      "url": "https://tiktok.com/@username_anda",
-      "enabled": true
-    },
-    {
-      "id": "linkedin",
-      "label": "LinkedIn",
-      "url": "https://linkedin.com/in/username_anda",
-      "enabled": true
+      "url": "https://nu.or.id/author/a-habiburrahman"
     }
   ],
   "affiliateProducts": [
@@ -50,15 +32,30 @@
       "url": "https://tokopedia.com"
     }
   ],
-  "popularArticles": [],
-  "authorLinks": [
+  "socials": [
     {
-      "url": "https://jatim.nu.or.id/author/a-habiburrahman",
-      "label": ""
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/matt.hbb__",
+      "enabled": true
     },
     {
-      "url": "https://nu.or.id/author/a-habiburrahman",
-      "label": ""
+      "id": "facebook",
+      "label": "Facebook",
+      "url": "https://facebook.com/username_anda",
+      "enabled": true
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "url": "https://tiktok.com/@username_anda",
+      "enabled": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/username_anda",
+      "enabled": true
     }
   ]
 }
