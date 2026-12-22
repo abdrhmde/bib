@@ -1,0 +1,41 @@
+name: Update Artikel Otomatis
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'config.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ambil artikel terbaru dari sumber di config.json
+        run: python3 scripts/fetch_articles.py
+
+      - name: Commit & push jika articles.json berubah
+        run: |
+          if git diff --quiet articles.json; then
+            echo "Tidak ada perubahan pada articles.json."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add articles.json
+            git commit -m "chore: perbarui daftar artikel otomatis"
+            git push
+          fi

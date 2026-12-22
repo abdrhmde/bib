@@ -1,0 +1,109 @@
+media:
+  input: assets
+  output: assets
+
+content:
+  - name: settings
+    label: Pengaturan Bio
+    type: file
+    path: config.json
+    fields:
+      - name: profile
+        label: Profil
+        type: object
+        fields:
+          - name: name
+            label: Nama Tampilan
+            type: string
+            required: true
+          - name: initials
+            label: Inisial Cadangan
+            type: string
+            description: Tampil jika foto profil belum diisi atau gagal dimuat.
+          - name: avatarFile
+            label: Upload Foto Profil (Opsional)
+            type: image
+            description: Jika diunggah, foto ini akan menggantikan link foto profil.
+          - name: avatarUrl
+            label: Atau Link Foto Profil (URL)
+            type: string
+          - name: bio
+            label: Bio Singkat
+            type: text
+
+      - name: authorLinks
+        label: Link Author / Sumber Tulisan
+        type: object
+        list: true
+        description: Cukup tempel link halaman penulis (NU Online / blog ber-RSS). Artikel terbaru otomatis ditarik saat disimpan dan tiap 6 jam.
+        fields:
+          - name: url
+            label: URL Halaman Author atau Blog / RSS
+            type: string
+            required: true
+          - name: label
+            label: Nama Media (Opsional — kosongkan untuk deteksi otomatis)
+            type: string
+
+      - name: affiliateProducts
+        label: Produk Pilihan (Running Text)
+        type: object
+        list: true
+        description: Tambah, hapus, atau ubah urutan produk pilihan yang berjalan di bawah banner utama.
+        fields:
+          - name: title
+            label: Nama Produk
+            type: string
+            required: true
+          - name: url
+            label: Link Produk
+            type: string
+            required: true
+
+      - name: socials
+        label: Media Sosial
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Platform
+            type: select
+            options:
+              values:
+                - instagram
+                - facebook
+                - tiktok
+                - linkedin
+          - name: label
+            label: Nama Tampilan
+            type: string
+          - name: url
+            label: Link Profil
+            type: string
+          - name: enabled
+            label: Tampilkan
+            type: boolean
+            default: true
+
+      - name: popularArticles
+        label: Artikel Populer (Maks. 5)
+        type: object
+        list: true
+        description: Jika kosong atau kurang dari 5, slot sisanya otomatis diisi dari daftar artikel terbaru.
+        fields:
+          - name: url
+            label: Link Artikel
+            type: string
+            required: true
+          - name: title
+            label: Judul (Opsional jika sudah ada di daftar artikel)
+            type: string
+          - name: category
+            label: Kategori (Opsional)
+            type: string
+          - name: portal
+            label: Nama Media (Opsional)
+            type: string
+          - name: image
+            label: Link Foto Utama (Opsional)
+            type: string

@@ -1,0 +1,64 @@
+{
+  "profile": {
+    "name": "A. Habiburrahman",
+    "initials": "AH",
+    "avatarFile": "",
+    "avatarUrl": "https://storage.nu.or.id/storage/authors/1_1/thumb/iafr03626-copy_1770734498.webp",
+    "bio": "Tulis bio singkat Anda di sini secara manual — misalnya profesi, minat kajian, atau catatan perkenalan."
+  },
+  "socials": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/username_anda",
+      "enabled": true
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": "https://facebook.com/username_anda",
+      "enabled": true
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "url": "https://tiktok.com/@username_anda",
+      "enabled": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/username_anda",
+      "enabled": true
+    }
+  ],
+  "affiliateProducts": [
+    {
+      "title": "Buku Menuju Aswaja-Materialis",
+      "url": "https://shopee.co.id"
+    },
+    {
+      "title": "Kopi Arabika Ijen Bondowoso 250g",
+      "url": "https://tokopedia.com"
+    },
+    {
+      "title": "Sarung Tenun Premium Edisi Santri",
+      "url": "https://shopee.co.id"
+    },
+    {
+      "title": "Paket Kitab Kuning & Referensi Pesantren",
+      "url": "https://tokopedia.com"
+    }
+  ],
+  "popularArticles": [],
+  "authorLinks": [
+    {
+      "url": "https://jatim.nu.or.id/author/a-habiburrahman",
+      "label": ""
+    },
+    {
+      "url": "https://nu.or.id/author/a-habiburrahman",
+      "label": ""
+    }
+  ]
+}
