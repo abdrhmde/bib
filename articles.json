@@ -1,11 +1,21 @@
 {
-  "updatedAt": "2027-01-01T19:38:01+07:00",
+  "updatedAt": "2027-01-02T01:27:44+07:00",
   "total": 40,
   "sources": [
     "https://jatim.nu.or.id/author/a-habiburrahman",
     "https://nu.or.id/author/a-habiburrahman"
   ],
   "articles": [
+    {
+      "title": "LPPM Unisda Diseminasikan Hasil Penelitian dan Pengabdian kepada Masyarakat",
+      "url": "https://jatim.nu.or.id/pendidikan/lppm-unisda-diseminasikan-hasil-penelitian-dan-pengabdian-kepada-masyarakat-5qk28",
+      "image": "https://storage.nu.or.id/storage/post/1_1/mid/37_1798811089.webp",
+      "category": "Pendidikan",
+      "portal": "NU Online Jatim",
+      "dateText": "Jumat, 1 Januari 2027 | 20:00 WIB",
+      "shortDate": "1 Jan 2027",
+      "publishedAt": "2027-01-01T20:00:00+07:00"
+    },
     {
       "title": "Berikut 10 Program Kerja LPBH PBNU 2027, Diantaranya Advokasi Pengamanan Aset",
       "url": "https://jatim.nu.or.id/nuonline/berikut-10-program-kerja-lpbh-pbnu-2027-diantaranya-advokasi-pengamanan-aset-0oo2b",
@@ -195,16 +205,6 @@
       "dateText": "Ahad, 27 Desember 2026 | 15:00 WIB",
       "shortDate": "27 Des 2026",
       "publishedAt": "2026-12-27T15:00:00+07:00"
-    },
-    {
-      "title": "Lakpesdam NU Sekaran Lamongan Luncurkan 'Payung Anak' Demi Cegah Kekerasan",
-      "url": "https://jatim.nu.or.id/pantura/lakpesdam-nu-sekaran-lamongan-luncurkan-payung-anak-demi-cegah-kekerasan-tUoNX",
-      "image": "https://storage.nu.or.id/storage/post/1_1/mid/32_1798293590.webp",
-      "category": "Pantura",
-      "portal": "NU Online Jatim",
-      "dateText": "Sabtu, 26 Desember 2026 | 19:00 WIB",
-      "shortDate": "26 Des 2026",
-      "publishedAt": "2026-12-26T19:00:00+07:00"
     },
     {
       "title": "NU Online Raih AMSI Awards 2026 Kategori Inovasi Strategi dan Engagement Terbaik",
