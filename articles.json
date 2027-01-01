@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:51:00+07:00",
+  "updatedAt": "2027-01-01T19:38:01+07:00",
   "total": 40,
   "sources": [
     "https://jatim.nu.or.id/author/a-habiburrahman",
@@ -7,14 +7,34 @@
   ],
   "articles": [
     {
-      "title": "Muslimat NU Surabaya Akan Bangun Asrama untuk Mahasiswi Unusa",
-      "url": "https://jatim.nu.or.id/metropolis/muslimat-nu-surabaya-akan-bangun-asrama-untuk-mahasiswi-unusa-nND9v",
-      "image": "https://storage.nu.or.id/storage/post/1_1/mid/1004697486_1798776560.webp",
+      "title": "Berikut 10 Program Kerja LPBH PBNU 2027, Diantaranya Advokasi Pengamanan Aset",
+      "url": "https://jatim.nu.or.id/nuonline/berikut-10-program-kerja-lpbh-pbnu-2027-diantaranya-advokasi-pengamanan-aset-0oo2b",
+      "image": "https://storage.nu.or.id/storage/post/1_1/mid/ketua-lpbnu-news-31122026-10-program-aji_1798735354.webp",
+      "category": "NU Online",
+      "portal": "NU Online Jatim",
+      "dateText": "Jumat, 1 Januari 2027 | 17:00 WIB",
+      "shortDate": "1 Jan 2027",
+      "publishedAt": "2027-01-01T17:00:00+07:00"
+    },
+    {
+      "title": "Awali 2027, Banser Bangkalan Teguhkan Komitmen Pengabdian kepada Masyarakat",
+      "url": "https://jatim.nu.or.id/madura/awali-2027-banser-bangkalan-teguhkan-komitmen-pengabdian-kepada-masyarakat-YINSS",
+      "image": "https://storage.nu.or.id/storage/post/1_1/mid/1003663707_1798805401.webp",
+      "category": "Madura",
+      "portal": "NU Online Jatim",
+      "dateText": "Jumat, 1 Januari 2027 | 15:00 WIB",
+      "shortDate": "1 Jan 2027",
+      "publishedAt": "2027-01-01T15:00:00+07:00"
+    },
+    {
+      "title": "Dukung Pendidikan Perempuan, Muslimat NU Surabaya Bangun Asrama Mahasiswi Unusa",
+      "url": "https://jatim.nu.or.id/metropolis/dukung-pendidikan-perempuan-muslimat-nu-surabaya-bangun-asrama-mahasiswi-unusa-nND9v",
+      "image": "https://storage.nu.or.id/storage/post/1_1/mid/36_1798804863.webp",
       "category": "Metropolis",
       "portal": "NU Online Jatim",
-      "dateText": "Jumat, 1 Januari 2027 | 13:00 WIB",
+      "dateText": "Jumat, 1 Januari 2027 | 09:00 WIB",
       "shortDate": "1 Jan 2027",
-      "publishedAt": "2027-01-01T13:00:00+07:00"
+      "publishedAt": "2027-01-01T09:00:00+07:00"
     },
     {
       "title": "Ketum PBNU Sampaikan Pesan Reflektif Jelang Pergantian Tahun Baru 2027",
@@ -185,26 +205,6 @@
       "dateText": "Sabtu, 26 Desember 2026 | 19:00 WIB",
       "shortDate": "26 Des 2026",
       "publishedAt": "2026-12-26T19:00:00+07:00"
-    },
-    {
-      "title": "Ansor Kota Probolinggo Kukuhkan Satgas Ketahanan Pangan, Tanam 2.650 Bibit Pisang Cavendish",
-      "url": "https://jatim.nu.or.id/tapal-kuda/ansor-kota-probolinggo-kukuhkan-satgas-ketahanan-pangan-tanam-2-650-bibit-pisang-cavendish-B5D9Q",
-      "image": "https://storage.nu.or.id/storage/post/1_1/mid/31_1798290391.webp",
-      "category": "Tapal Kuda",
-      "portal": "NU Online Jatim",
-      "dateText": "Sabtu, 26 Desember 2026 | 17:00 WIB",
-      "shortDate": "26 Des 2026",
-      "publishedAt": "2026-12-26T17:00:00+07:00"
-    },
-    {
-      "title": "Istighotsah Jumat Legi, Ketua PCNU Pasuruan Ajak Warga Manfaatkan Layanan RSNU",
-      "url": "https://jatim.nu.or.id/tapal-kuda/istighotsah-jumat-legi-ketua-pcnu-pasuruan-ajak-warga-manfaatkan-layanan-rsnu-nZIME",
-      "image": "https://storage.nu.or.id/storage/post/1_1/mid/30_1798276708.webp",
-      "category": "Tapal Kuda",
-      "portal": "NU Online Jatim",
-      "dateText": "Sabtu, 26 Desember 2026 | 15:00 WIB",
-      "shortDate": "26 Des 2026",
-      "publishedAt": "2026-12-26T15:00:00+07:00"
     },
     {
       "title": "NU Online Raih AMSI Awards 2026 Kategori Inovasi Strategi dan Engagement Terbaik",
