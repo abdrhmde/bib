@@ -1,11 +1,21 @@
 {
-  "updatedAt": "2027-01-01T01:32:48+07:00",
+  "updatedAt": "2027-01-01T13:51:00+07:00",
   "total": 40,
   "sources": [
     "https://jatim.nu.or.id/author/a-habiburrahman",
     "https://nu.or.id/author/a-habiburrahman"
   ],
   "articles": [
+    {
+      "title": "Muslimat NU Surabaya Akan Bangun Asrama untuk Mahasiswi Unusa",
+      "url": "https://jatim.nu.or.id/metropolis/muslimat-nu-surabaya-akan-bangun-asrama-untuk-mahasiswi-unusa-nND9v",
+      "image": "https://storage.nu.or.id/storage/post/1_1/mid/1004697486_1798776560.webp",
+      "category": "Metropolis",
+      "portal": "NU Online Jatim",
+      "dateText": "Jumat, 1 Januari 2027 | 13:00 WIB",
+      "shortDate": "1 Jan 2027",
+      "publishedAt": "2027-01-01T13:00:00+07:00"
+    },
     {
       "title": "Ketum PBNU Sampaikan Pesan Reflektif Jelang Pergantian Tahun Baru 2027",
       "url": "https://jatim.nu.or.id/nuonline/ketum-pbnu-sampaikan-pesan-reflektif-jelang-pergantian-tahun-baru-2027-8l942",
@@ -195,16 +205,6 @@
       "dateText": "Sabtu, 26 Desember 2026 | 15:00 WIB",
       "shortDate": "26 Des 2026",
       "publishedAt": "2026-12-26T15:00:00+07:00"
-    },
-    {
-      "title": "Harlah Ke-104 NU, Ketum PBNU Ajak Perkuat Akar Tradisi dan Kemandirian Jamiyah",
-      "url": "https://jatim.nu.or.id/nuonline/harlah-ke-104-nu-ketum-pbnu-ajak-perkuat-akar-tradisi-dan-kemandirian-jamiyah-p6jzL",
-      "image": "https://storage.nu.or.id/storage/post/1_1/mid/1001024560_1798243629.webp",
-      "category": "NU Online",
-      "portal": "NU Online Jatim",
-      "dateText": "Sabtu, 26 Desember 2026 | 13:00 WIB",
-      "shortDate": "26 Des 2026",
-      "publishedAt": "2026-12-26T13:00:00+07:00"
     },
     {
       "title": "NU Online Raih AMSI Awards 2026 Kategori Inovasi Strategi dan Engagement Terbaik",
